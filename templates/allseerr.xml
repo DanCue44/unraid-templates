@@ -21,8 +21,8 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
-### 3.5.2.10 (2026-11-28)
-- Books found through Talearr with a Goodreads id can be requested
+### 3.5.2.11 (2026-11-28)
+- Books found through Talearr with a Goodreads id can be requested, including ones Talearr finds only by title
 
 ### 3.5.2.9 (2026-11-28)
 - Book search also finds books OpenLibrary does not have, through Talearr or Chaptarr
