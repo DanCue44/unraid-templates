@@ -18,6 +18,10 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.75 (2026-11-28)
+- Publisher's Packs added from Audible results link their files and import
+- Manual Import uses books already in your library and says which files it skipped and why
+
 ### 0.18.74 (2026-11-27)
 - Link Existing Files also offers files already in Talearr on another book, and moves them
 
@@ -29,14 +33,9 @@
 - Link Existing Files when adding a book
 - Publisher's Pack audiobooks no longer imported as copies of book 1
 
-### 0.18.71 (2026-11-24)
-- Optional Clean Series From Titles setting and a Display Title per book
-- Duplicate audiobook recordings merged, new Make Primary button
-- Allseerr requests by Goodreads id no longer stuck in the pending queue
-
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-11-27</Date>
+  <Date>2026-11-28</Date>
   <CPUset/>
   <DonateText>Leave a tip for Talearr</DonateText>
   <DonateLink>https://buy.stripe.com/dRm8wQ6ox7Ive9M3hv8k801</DonateLink>

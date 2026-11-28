@@ -21,25 +21,22 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.10 (2026-11-28)
+- Books found through Talearr with a Goodreads id can be requested
+
+### 3.5.2.9 (2026-11-28)
+- Book search also finds books OpenLibrary does not have, through Talearr or Chaptarr
+- Music shelves explain why ListenBrainz could not be loaded instead of a bare 500 error
+
 ### 3.5.2.8 (2026-11-27)
 - Saving user settings through the API works for users who follow the server genre blocks
 
 ### 3.5.2.7 (2026-11-27)
 - Custom accent colors now show across the Ambient interface
 
-### 3.5.2.6 (2026-11-27)
-- Narrator pages: a narrator's audiobooks grouped by author and series, and narrator search
-- Grimmory for ebooks and audiobooks, including User Access
-
-### 3.5.2.5 (2026-11-22)
-- Sign in with your own OpenID Connect provider (Authentik, Authelia, Keycloak)
-- Multiple webhooks, Notify Me Too, genre blocks
-- Optional: users remove what only they requested, Not Found after X days, unwatched request limit, watched cleanup page
-- Tracearr watch history, Advanced Requests options per user
-
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-11-27</Date>
+  <Date>2026-11-28</Date>
   <License>MIT</License>
   <DefaultTagDescription>Stable releases</DefaultTagDescription>
   <Branch>
