@@ -18,6 +18,10 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.76 (2026-11-30)
+- Audiobook series owned in one narration stay whole instead of splitting into a "(Narrated by ...)" group
+- Edit book details series changes also remove the book from that group
+
 ### 0.18.75 (2026-11-28)
 - Publisher's Packs added from Audible results link their files and import
 - Manual Import uses books already in your library and says which files it skipped and why
@@ -28,14 +32,9 @@
 ### 0.18.73 (2026-11-27)
 - Audiobook Only hides books that only have Kindle or print editions
 
-### 0.18.72 (2026-11-27)
-- Optional Audiobook Only mode hides books with no audiobook edition
-- Link Existing Files when adding a book
-- Publisher's Pack audiobooks no longer imported as copies of book 1
-
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-11-28</Date>
+  <Date>2026-11-30</Date>
   <CPUset/>
   <DonateText>Leave a tip for Talearr</DonateText>
   <DonateLink>https://buy.stripe.com/dRm8wQ6ox7Ive9M3hv8k801</DonateLink>
