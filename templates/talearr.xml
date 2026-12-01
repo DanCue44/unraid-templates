@@ -18,6 +18,10 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.77 (2026-12-01)
+- Remove series button on the author page takes every book out of a series, with Restore
+- A series listed as "X" and "X Series" shows once
+
 ### 0.18.76 (2026-11-30)
 - Audiobook series owned in one narration stay whole instead of splitting into a "(Narrated by ...)" group
 - Edit book details series changes also remove the book from that group
@@ -29,12 +33,9 @@
 ### 0.18.74 (2026-11-27)
 - Link Existing Files also offers files already in Talearr on another book, and moves them
 
-### 0.18.73 (2026-11-27)
-- Audiobook Only hides books that only have Kindle or print editions
-
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-11-30</Date>
+  <Date>2026-12-01</Date>
   <CPUset/>
   <DonateText>Leave a tip for Talearr</DonateText>
   <DonateLink>https://buy.stripe.com/dRm8wQ6ox7Ive9M3hv8k801</DonateLink>
