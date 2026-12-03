@@ -21,6 +21,9 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.15 (2026-12-03)
+- The Removal Requested button on title pages fits its label instead of overlapping the buttons beside it
+
 ### 3.5.2.14 (2026-12-03)
 - Large Lidarr music libraries import: full library lists wait at least 5 minutes
 - Music search no longer stays empty for an artist searched while MusicBrainz was busy
@@ -32,8 +35,6 @@
 ### 3.5.2.12 (2026-11-29)
 - Album and artist pages say when MusicBrainz is busy instead of showing 404, with Try Again
 
-### 3.5.2.11 (2026-11-28)
-- Books found through Talearr with a Goodreads id can be requested, including ones Talearr finds only by title
 
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
