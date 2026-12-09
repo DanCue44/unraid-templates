@@ -18,6 +18,13 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.79 (2026-12-09)
+- Books requested from Allseerr that Hardcover does not list are added from Goodreads data
+- Ebooks for authors who also have audiobooks import through Calibre again
+- Downloads matched to another book by the same author stay with the grabbed book when the files say so
+- Audiobooks count as released on their audiobook edition's date (calendar, Missing, searches)
+- Releases that write "Book 16" for a title ending in 16 are no longer rejected
+
 ### 0.18.78 (2026-12-08)
 - An audiobook first added from Audible is no longer added a second time once Hardcover lists it
 
@@ -29,13 +36,9 @@
 - Audiobook series owned in one narration stay whole instead of splitting into a "(Narrated by ...)" group
 - Edit book details series changes also remove the book from that group
 
-### 0.18.75 (2026-11-28)
-- Publisher's Packs added from Audible results link their files and import
-- Manual Import uses books already in your library and says which files it skipped and why
-
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-12-08</Date>
+  <Date>2026-12-09</Date>
   <CPUset/>
   <DonateText>Leave a tip for Talearr</DonateText>
   <DonateLink>https://buy.stripe.com/dRm8wQ6ox7Ive9M3hv8k801</DonateLink>
