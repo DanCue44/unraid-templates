@@ -18,6 +18,12 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.80 (2026-12-09)
+- Hardcover data loads again after the daily limit resets, without a restart
+- New Daily request reserve setting for Hardcover (Settings > Metadata)
+- Books requested while the reserve is reached are queued instead of failing
+- Pending requests that stay unavailable retry less often over time
+
 ### 0.18.79 (2026-12-09)
 - Books requested from Allseerr that Hardcover does not list are added from Goodreads data
 - Ebooks for authors who also have audiobooks import through Calibre again
@@ -31,10 +37,6 @@
 ### 0.18.77 (2026-12-01)
 - Remove series button on the author page takes every book out of a series, with Restore
 - A series listed as "X" and "X Series" shows once
-
-### 0.18.76 (2026-11-30)
-- Audiobook series owned in one narration stay whole instead of splitting into a "(Narrated by ...)" group
-- Edit book details series changes also remove the book from that group
 
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
