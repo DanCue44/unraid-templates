@@ -18,6 +18,9 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.82 (2026-12-10)
+- Adding a book by an author already in the library shows the author's own root folder
+
 ### 0.18.81 (2026-12-09)
 - New Reader Folder connection (Settings > Connect) copies imported ebooks to a folder a reader app watches, like Calibre-Web Automated
 - The Reader hand-off setting moves to a Reader Folder connection on update
@@ -36,12 +39,9 @@
 - Audiobooks count as released on their audiobook edition's date (calendar, Missing, searches)
 - Releases that write "Book 16" for a title ending in 16 are no longer rejected
 
-### 0.18.78 (2026-12-08)
-- An audiobook first added from Audible is no longer added a second time once Hardcover lists it
-
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-12-09</Date>
+  <Date>2026-12-10</Date>
   <CPUset/>
   <DonateText>Leave a tip for Talearr</DonateText>
   <DonateLink>https://buy.stripe.com/dRm8wQ6ox7Ive9M3hv8k801</DonateLink>
