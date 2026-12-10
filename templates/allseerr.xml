@@ -21,6 +21,9 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.19 (2026-12-10)
+- From the iPhone Home Screen, artwork at the top of pages runs under the status bar instead of leaving a dark strip
+
 ### 3.5.2.18 (2026-12-10)
 - On iPhone, the top edge of the search bar no longer looks blurred
 
@@ -31,9 +34,6 @@
 
 ### 3.5.2.16 (2026-12-04)
 - Music search keeps working while MusicBrainz is busy: busy answers are retried instead of pausing search
-
-### 3.5.2.15 (2026-12-03)
-- The Removal Requested button on title pages fits its label instead of overlapping the buttons beside it
 
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
