@@ -21,6 +21,9 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.20 (2026-12-10)
+- On phones, the buttons at the top of the page sit a little lower, clear of the soft band under the iOS status bar
+
 ### 3.5.2.19 (2026-12-10)
 - From the iPhone Home Screen, artwork at the top of pages runs under the status bar instead of leaving a dark strip
 
@@ -31,9 +34,6 @@
 - Book pages show the book's series in order with each book's status
 - Book details show the Audible ID of the audiobook edition
 - Stuck download emails are no longer sent again after the book server restarts
-
-### 3.5.2.16 (2026-12-04)
-- Music search keeps working while MusicBrainz is busy: busy answers are retried instead of pausing search
 
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
