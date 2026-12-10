@@ -21,6 +21,9 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.18 (2026-12-10)
+- On iPhone, the top edge of the search bar no longer looks blurred
+
 ### 3.5.2.17 (2026-12-09)
 - Book pages show the book's series in order with each book's status
 - Book details show the Audible ID of the audiobook edition
@@ -32,13 +35,9 @@
 ### 3.5.2.15 (2026-12-03)
 - The Removal Requested button on title pages fits its label instead of overlapping the buttons beside it
 
-### 3.5.2.14 (2026-12-03)
-- Large Lidarr music libraries import: full library lists wait at least 5 minutes
-- Music search no longer stays empty for an artist searched while MusicBrainz was busy
-
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-12-09</Date>
+  <Date>2026-12-10</Date>
   <License>MIT</License>
   <DefaultTagDescription>Stable releases</DefaultTagDescription>
   <Branch>
