@@ -18,6 +18,11 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.81 (2026-12-09)
+- New Reader Folder connection (Settings > Connect) copies imported ebooks to a folder a reader app watches, like Calibre-Web Automated
+- The Reader hand-off setting moves to a Reader Folder connection on update
+- Edit Book no longer crashes when opened from a library poster
+
 ### 0.18.80 (2026-12-09)
 - Hardcover data loads again after the daily limit resets, without a restart
 - New Daily request reserve setting for Hardcover (Settings > Metadata)
@@ -33,10 +38,6 @@
 
 ### 0.18.78 (2026-12-08)
 - An audiobook first added from Audible is no longer added a second time once Hardcover lists it
-
-### 0.18.77 (2026-12-01)
-- Remove series button on the author page takes every book out of a series, with Restore
-- A series listed as "X" and "X Series" shows once
 
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
