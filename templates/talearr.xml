@@ -18,6 +18,9 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.84 (2026-12-11)
+- An Audible audiobook that holds several books (named in its subtitle) is its own book again, not attached to the first book it holds; files already linked to it move over on the next author refresh
+
 ### 0.18.83 (2026-12-11)
 - Adding a book by an author already in your library no longer fails when the last root folder used in an add window has been removed
 
@@ -28,12 +31,6 @@
 - New Reader Folder connection (Settings > Connect) copies imported ebooks to a folder a reader app watches, like Calibre-Web Automated
 - The Reader hand-off setting moves to a Reader Folder connection on update
 - Edit Book no longer crashes when opened from a library poster
-
-### 0.18.80 (2026-12-09)
-- Hardcover data loads again after the daily limit resets, without a restart
-- New Daily request reserve setting for Hardcover (Settings > Metadata)
-- Books requested while the reserve is reached are queued instead of failing
-- Pending requests that stay unavailable retry less often over time
 
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
