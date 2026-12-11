@@ -21,6 +21,10 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.21 (2026-12-11)
+- On a folding phone, buttons no longer hide under the status bar column at the side, and artwork runs under it
+- On an open folding phone, the tab bar is a centered pill
+
 ### 3.5.2.20 (2026-12-10)
 - On phones, the buttons at the top of the page sit a little lower, clear of the soft band under the iOS status bar
 
@@ -30,14 +34,9 @@
 ### 3.5.2.18 (2026-12-10)
 - On iPhone, the top edge of the search bar no longer looks blurred
 
-### 3.5.2.17 (2026-12-09)
-- Book pages show the book's series in order with each book's status
-- Book details show the Audible ID of the audiobook edition
-- Stuck download emails are no longer sent again after the book server restarts
-
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-12-10</Date>
+  <Date>2026-12-11</Date>
   <License>MIT</License>
   <DefaultTagDescription>Stable releases</DefaultTagDescription>
   <Branch>
