@@ -18,6 +18,9 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.83 (2026-12-11)
+- Adding a book by an author already in your library no longer fails when the last root folder used in an add window has been removed
+
 ### 0.18.82 (2026-12-10)
 - Adding a book by an author already in the library shows the author's own root folder
 
@@ -32,16 +35,9 @@
 - Books requested while the reserve is reached are queued instead of failing
 - Pending requests that stay unavailable retry less often over time
 
-### 0.18.79 (2026-12-09)
-- Books requested from Allseerr that Hardcover does not list are added from Goodreads data
-- Ebooks for authors who also have audiobooks import through Calibre again
-- Downloads matched to another book by the same author stay with the grabbed book when the files say so
-- Audiobooks count as released on their audiobook edition's date (calendar, Missing, searches)
-- Releases that write "Book 16" for a title ending in 16 are no longer rejected
-
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-12-10</Date>
+  <Date>2026-12-11</Date>
   <CPUset/>
   <DonateText>Leave a tip for Talearr</DonateText>
   <DonateLink>https://buy.stripe.com/dRm8wQ6ox7Ive9M3hv8k801</DonateLink>

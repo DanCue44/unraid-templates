@@ -21,6 +21,9 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.24 (2026-12-11)
+- Admins see a Screen line under the version in the phone menu, to diagnose layout problems on unusual screens
+
 ### 3.5.2.23 (2026-12-11)
 - On a folding phone, the side column is recognised more reliably, so the tabs move into it
 
@@ -31,9 +34,6 @@
 ### 3.5.2.21 (2026-12-11)
 - On a folding phone, buttons no longer hide under the status bar column at the side, and artwork runs under it
 - On an open folding phone, the tab bar is a centered pill
-
-### 3.5.2.20 (2026-12-10)
-- On phones, the buttons at the top of the page sit a little lower, clear of the soft band under the iOS status bar
 
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
