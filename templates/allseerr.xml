@@ -21,6 +21,10 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.22 (2026-12-11)
+- On a folding phone, the tabs sit in the status bar column at the side, under the clock
+- On a small tablet held sideways, the tabs are a rail down the left edge
+
 ### 3.5.2.21 (2026-12-11)
 - On a folding phone, buttons no longer hide under the status bar column at the side, and artwork runs under it
 - On an open folding phone, the tab bar is a centered pill
@@ -30,9 +34,6 @@
 
 ### 3.5.2.19 (2026-12-10)
 - From the iPhone Home Screen, artwork at the top of pages runs under the status bar instead of leaving a dark strip
-
-### 3.5.2.18 (2026-12-10)
-- On iPhone, the top edge of the search bar no longer looks blurred
 
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
