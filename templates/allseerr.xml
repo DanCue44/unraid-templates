@@ -21,6 +21,9 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.27 (2026-12-12)
+- Sign in with Allseerr for Audiobookshelf: setup now matches existing users by username, and signing out returns to the Audiobookshelf login page instead of an error
+
 ### 3.5.2.26 (2026-12-12)
 - Private books, seen only by the people who requested them, in Allseerr and Audiobookshelf; a later request opens one without downloading it again
 - Made private by subject rules, an admin button on the book page, or a box when requesting (Settings &gt; Private Books)
@@ -30,9 +33,6 @@
 
 ### 3.5.2.24 (2026-12-11)
 - Admins see a Screen line under the version in the phone menu, to diagnose layout problems on unusual screens
-
-### 3.5.2.23 (2026-12-11)
-- On a folding phone, the side column is recognised more reliably, so the tabs move into it
 
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
