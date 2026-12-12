@@ -21,6 +21,9 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.25 (2026-12-11)
+- On a folding phone opened from the Home Screen, the tabs are a rail down the right edge while the phone is open, and stay in the bottom bar while it is closed
+
 ### 3.5.2.24 (2026-12-11)
 - Admins see a Screen line under the version in the phone menu, to diagnose layout problems on unusual screens
 
@@ -30,10 +33,6 @@
 ### 3.5.2.22 (2026-12-11)
 - On a folding phone, the tabs sit in the status bar column at the side, under the clock
 - On a small tablet held sideways, the tabs are a rail down the left edge
-
-### 3.5.2.21 (2026-12-11)
-- On a folding phone, buttons no longer hide under the status bar column at the side, and artwork runs under it
-- On an open folding phone, the tab bar is a centered pill
 
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
