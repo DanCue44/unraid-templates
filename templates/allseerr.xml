@@ -21,6 +21,10 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.26 (2026-12-12)
+- Private books, seen only by the people who requested them, in Allseerr and Audiobookshelf; a later request opens one without downloading it again
+- Made private by subject rules, an admin button on the book page, or a box when requesting (Settings &gt; Private Books)
+
 ### 3.5.2.25 (2026-12-11)
 - On a folding phone opened from the Home Screen, the tabs are a rail down the right edge while the phone is open, and stay in the bottom bar while it is closed
 
@@ -30,13 +34,9 @@
 ### 3.5.2.23 (2026-12-11)
 - On a folding phone, the side column is recognised more reliably, so the tabs move into it
 
-### 3.5.2.22 (2026-12-11)
-- On a folding phone, the tabs sit in the status bar column at the side, under the clock
-- On a small tablet held sideways, the tabs are a rail down the left edge
-
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-12-11</Date>
+  <Date>2026-12-12</Date>
   <License>MIT</License>
   <DefaultTagDescription>Stable releases</DefaultTagDescription>
   <Branch>
