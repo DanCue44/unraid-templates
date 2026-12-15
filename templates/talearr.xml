@@ -18,6 +18,9 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.86 (2026-12-15)
+- Requesting a book whose title holds an ignored term (such as "Boxed Set") no longer gets stuck at "being prepared"; requests already stuck finish by themselves after the update
+
 ### 0.18.85 (2026-12-15)
 - Hardcover listings of an audiobook titled with the series place ("Title: Series, Book 2") are part of the book instead of extra books that took its file; extra books already added are merged back on the next author refresh
 
@@ -26,9 +29,6 @@
 
 ### 0.18.83 (2026-12-11)
 - Adding a book by an author already in your library no longer fails when the last root folder used in an add window has been removed
-
-### 0.18.82 (2026-12-10)
-- Adding a book by an author already in the library shows the author's own root folder
 
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
