@@ -18,6 +18,10 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.87 (2026-12-16)
+- An author is no longer renamed to a broken second Hardcover entry ("Name, Name"); authors already renamed move back on the next refresh, with books and files
+- Series Hardcover lists more than once under the same name show as one (new option Join Same Name Series in Settings > Metadata to keep them apart)
+
 ### 0.18.86 (2026-12-15)
 - Requesting a book whose title holds an ignored term (such as "Boxed Set") no longer gets stuck at "being prepared"; requests already stuck finish by themselves after the update
 
@@ -27,12 +31,9 @@
 ### 0.18.84 (2026-12-11)
 - An Audible audiobook that holds several books (named in its subtitle) is its own book again, not attached to the first book it holds; files already linked to it move over on the next author refresh
 
-### 0.18.83 (2026-12-11)
-- Adding a book by an author already in your library no longer fails when the last root folder used in an add window has been removed
-
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-12-15</Date>
+  <Date>2026-12-16</Date>
   <CPUset/>
   <DonateText>Leave a tip for Talearr</DonateText>
   <DonateLink>https://buy.stripe.com/dRm8wQ6ox7Ive9M3hv8k801</DonateLink>
