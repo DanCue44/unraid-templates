@@ -18,6 +18,9 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.88 (2026-12-16)
+- When the metadata profile turns down every edition of a book you add (such as a language it does not allow), Add Book says which profile and why instead of "being prepared", and the request is no longer retried
+
 ### 0.18.87 (2026-12-16)
 - An author is no longer renamed to a broken second Hardcover entry ("Name, Name"); authors already renamed move back on the next refresh, with books and files
 - Series Hardcover lists more than once under the same name show as one (new option Join Same Name Series in Settings > Metadata to keep them apart)
@@ -27,9 +30,6 @@
 
 ### 0.18.85 (2026-12-15)
 - Hardcover listings of an audiobook titled with the series place ("Title: Series, Book 2") are part of the book instead of extra books that took its file; extra books already added are merged back on the next author refresh
-
-### 0.18.84 (2026-12-11)
-- An Audible audiobook that holds several books (named in its subtitle) is its own book again, not attached to the first book it holds; files already linked to it move over on the next author refresh
 
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
