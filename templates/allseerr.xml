@@ -21,6 +21,9 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.29 (2026-12-17)
+- The Lidarr scan no longer stops Allseerr on very large music libraries; albums are read one artist at a time
+
 ### 3.5.2.28 (2026-12-15)
 - Sign in with Allseerr for Grimmory; Grimmory can be the comics app, with a hint about its Komga API for comic readers
 - Remove button for each connected app in User Access
@@ -33,12 +36,9 @@
 - Private books, seen only by the people who requested them, in Allseerr and Audiobookshelf; a later request opens one without downloading it again
 - Made private by subject rules, an admin button on the book page, or a box when requesting (Settings &gt; Private Books)
 
-### 3.5.2.25 (2026-12-11)
-- On a folding phone opened from the Home Screen, the tabs are a rail down the right edge while the phone is open, and stay in the bottom bar while it is closed
-
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-12-15</Date>
+  <Date>2026-12-17</Date>
   <License>MIT</License>
   <DefaultTagDescription>Stable releases</DefaultTagDescription>
   <Branch>
