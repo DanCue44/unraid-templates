@@ -18,6 +18,9 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.90 (2026-12-21)
+- A multi-file audiobook no longer gets a folder for every file when the naming format has the part number in the folder name
+
 ### 0.18.89 (2026-12-18)
 - A book whose monitored edition has no cover shows the same cover in the Library as on its book page instead of the placeholder
 
@@ -28,13 +31,10 @@
 - An author is no longer renamed to a broken second Hardcover entry ("Name, Name"); authors already renamed move back on the next refresh, with books and files
 - Series Hardcover lists more than once under the same name show as one (new option Join Same Name Series in Settings > Metadata to keep them apart)
 
-### 0.18.86 (2026-12-15)
-- Requesting a book whose title holds an ignored term (such as "Boxed Set") no longer gets stuck at "being prepared"; requests already stuck finish by themselves after the update
-
 
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-12-18</Date>
+  <Date>2026-12-21</Date>
   <CPUset/>
   <DonateText>Leave a tip for Talearr</DonateText>
   <DonateLink>https://buy.stripe.com/dRm8wQ6ox7Ive9M3hv8k801</DonateLink>
