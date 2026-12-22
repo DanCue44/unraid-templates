@@ -18,6 +18,11 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.92 (2026-12-22)
+- Change Cover on the book page: pick from the book's editions, Audible, Apple Books or Open Library, upload an image, or paste a link
+- Series has its own entry in the Library menu
+- An optional new look for the whole app in Settings > UI > Look (Classic stays the default)
+
 ### 0.18.91 (2026-12-21)
 - A book by two authors in the library no longer shows as missing under the author without the file; it says "In library" and leaves Wanted
 
@@ -27,12 +32,9 @@
 ### 0.18.89 (2026-12-18)
 - A book whose monitored edition has no cover shows the same cover in the Library as on its book page instead of the placeholder
 
-### 0.18.88 (2026-12-16)
-- When the metadata profile turns down every edition of a book you add (such as a language it does not allow), Add Book says which profile and why instead of "being prepared", and the request is no longer retried
-
 Full changelog: https://github.com/DanCue44/Talearr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-12-21</Date>
+  <Date>2026-12-22</Date>
   <CPUset/>
   <DonateText>Leave a tip for Talearr</DonateText>
   <DonateLink>https://buy.stripe.com/dRm8wQ6ox7Ive9M3hv8k801</DonateLink>
