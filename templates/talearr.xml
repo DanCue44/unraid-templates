@@ -18,6 +18,10 @@
   <ExtraParams/>
   <PostArgs/>
   <Changes>
+### 0.18.94 (2026-12-25)
+- Sort the Series page by any column, and jump to a letter when it is in title order
+- A series is no longer listed twice (once for audiobooks, once for ebooks) when its two sides carry different ids
+
 ### 0.18.93 (2026-12-22)
 - A File Type entry in the Books custom filter, to list books by the type of their files (for example audiobooks that are still MP3)
 
@@ -28,11 +32,8 @@
 
 ### 0.18.91 (2026-12-21)
 - A book by two authors in the library no longer shows as missing under the author without the file; it says "In library" and leaves Wanted
-
-### 0.18.90 (2026-12-21)
-- A multi-file audiobook no longer gets a folder for every file when the naming format has the part number in the folder name
   </Changes>
-  <Date>2026-12-22</Date>
+  <Date>2026-12-25</Date>
   <CPUset/>
   <DonateText>Leave a tip for Talearr</DonateText>
   <DonateLink>https://buy.stripe.com/dRm8wQ6ox7Ive9M3hv8k801</DonateLink>
