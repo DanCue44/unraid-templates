@@ -21,6 +21,11 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.30 (2026-12-25)
+- Connect your stack (Settings &gt; Services): Allseerr finds Sonarr, Radarr, Lidarr, Talearr, Prowlarr and NZBGet on your server and connects them with one button, with an Undo for every change
+- No apps yet? It can install them: pick the apps and paste one line into the server's terminal
+- A Plex movie with a 1080p and a 4K copy in one library counts as available in both
+
 ### 3.5.2.29 (2026-12-17)
 - The Lidarr scan no longer stops Allseerr on very large music libraries; albums are read one artist at a time
 
@@ -32,13 +37,9 @@
 ### 3.5.2.27 (2026-12-12)
 - Sign in with Allseerr for Audiobookshelf: setup now matches existing users by username, and signing out returns to the Audiobookshelf login page instead of an error
 
-### 3.5.2.26 (2026-12-12)
-- Private books, seen only by the people who requested them, in Allseerr and Audiobookshelf; a later request opens one without downloading it again
-- Made private by subject rules, an admin button on the book page, or a box when requesting (Settings &gt; Private Books)
-
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
-  <Date>2026-12-17</Date>
+  <Date>2026-12-25</Date>
   <License>MIT</License>
   <DefaultTagDescription>Stable releases</DefaultTagDescription>
   <Branch>
