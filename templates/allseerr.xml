@@ -21,6 +21,9 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.31 (2026-12-25)
+- An album by an artist who is new to Lidarr is searched right away when automatic search is on
+
 ### 3.5.2.30 (2026-12-25)
 - Connect your stack (Settings &gt; Services): Allseerr finds Sonarr, Radarr, Lidarr, Talearr, Prowlarr and NZBGet on your server and connects them with one button, with an Undo for every change
 - No apps yet? It can install them: pick the apps and paste one line into the server's terminal
@@ -33,9 +36,6 @@
 - Sign in with Allseerr for Grimmory; Grimmory can be the comics app, with a hint about its Komga API for comic readers
 - Remove button for each connected app in User Access
 - Grimmory and other Java apps no longer time out calling Allseerr over plain http
-
-### 3.5.2.27 (2026-12-12)
-- Sign in with Allseerr for Audiobookshelf: setup now matches existing users by username, and signing out returns to the Audiobookshelf login page instead of an error
 
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
