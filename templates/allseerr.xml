@@ -21,6 +21,10 @@
   <Icon>https://raw.githubusercontent.com/DanCue44/Allseerr/main/public/android-chrome-512x512.png</Icon>
   <ExtraSearchTerms>seerr overseerr jellyseerr requests lidarr chaptarr readarr bazarr audiobookshelf music books audiobooks</ExtraSearchTerms>
   <Changes>
+### 3.5.2.32 (2026-12-25)
+- Connect an e-reader: a Connect button under Reading apps makes a sign in for KOReader or CrossPoint (needs NoBookEnds Sync 1.9.0, coming next)
+- The Reading apps page is easier to read, on phones most of all
+
 ### 3.5.2.31 (2026-12-25)
 - An album by an artist who is new to Lidarr is searched right away when automatic search is on
 
@@ -31,11 +35,6 @@
 
 ### 3.5.2.29 (2026-12-17)
 - The Lidarr scan no longer stops Allseerr on very large music libraries; albums are read one artist at a time
-
-### 3.5.2.28 (2026-12-15)
-- Sign in with Allseerr for Grimmory; Grimmory can be the comics app, with a hint about its Komga API for comic readers
-- Remove button for each connected app in User Access
-- Grimmory and other Java apps no longer time out calling Allseerr over plain http
 
 Full changelog: https://github.com/DanCue44/Allseerr/blob/main/CHANGELOG.md
   </Changes>
